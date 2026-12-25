@@ -1,65 +1,84 @@
-
-<!-- <img width="250" align="right" src="https://c.tenor.com/_DOBjnGspYAAAAAM/code-coding.gif"> -->
-
-
-<!-- <h3 align="center">
-  Welcome to Mohamed Samir profile!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3> -->
-
-<!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Software%20Engineer;Front-End%20Developer;Always%20learning%20new%20things&font=Fira%20Code&size=28&duration=3500&center=true&width=440&height=45&color=#1F3AF7FF&vCenter=true&size=22"></a>
-</p> 
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Cloud+%26+DevOps+Engineer;AWS+%7C+Red+Hat+Linux+%7C+OpenShift;Terraform+%E2%80%A2+Ansible+%E2%80%A2+Jenkins&font=Fira+Code&size=24&duration=3500&center=true&width=520&height=45&color=1F3AF7FF&vCenter=true" alt="Typing SVG" />
+  </a>
+</p>
 
-<img align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="350" height="200" />
+<img align="right" alt="Coding GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="320" height="190" />
 
+### 👋 About Me
 
-- 🏢 I'm a Software Engineer 
-- 👨‍💻 As a computer engineering student, I'm constantly learning and exploring new technologies to improve my skills.
-<!-- - 💬 Ask me about my experience with JavaScript, ReactJS, and NodeJS, or anything related to web development. -->
-<!-- - ⚡ Fun Fact: I'm a coffee enthusiast and my perfect day would start and end with a cup of coffee. -->
-- 👨‍💻 Check out my portfolio at https://mosamir.me/ to see some of the projects I've worked on.
+- ☁️ **Cloud & DevOps Engineer** with a B.Sc. in **Computer Engineering** (2019–2024) and intensive hands-on training from **NTI**, **DEPI**, and **ITI**.
+- 🛠️ Experienced in **AWS cloud architecture**, **Red Hat Linux (RHEL)** administration, and infrastructure automation using **Terraform** and **Ansible**.
+- 🚀 Skilled in building **CI/CD pipelines** with **Jenkins** & **GitLab CI/CD**, and deploying containerized workloads on **OpenShift / Kubernetes** and **Podman / Docker**.
+- 🔒 Strong focus on cloud security, scalability, and system reliability.
+- 🌐 Check out my portfolio: [mosamir.me](https://mosamir.me/)
+- 📫 Reach me at: [mosamir1.dev@gmail.com](mailto:mosamir1.dev@gmail.com)
 
+---
 
-### Connect with Me :
+### 🤝 Connect with Me
 
-<a href="https://linkedin.com/in/mohamed-samir-a04705200" target="_blank"><img src="https://img.shields.io/badge/-Mohamed%20Samir-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
-<a href="https://t.me/MoSamir_0" target="_blank"><img src="https://img.shields.io/badge/-Mohamed%20Samir-0077B5?style=for-the-badge&logo=Telegram&logoColor=white"/></a>
-### 🛠 &nbsp;Tech Stack
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![BootStrap](https://img.shields.io/badge/-BootStrap-05122A?style=flat&logo=bootstrap)&nbsp;
-![Tailwind](https://img.shields.io/badge/-Tailwindcss-05122A?style=flat&logo=tailwindcss)
-<!-- ![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)&nbsp; -->
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
+<a href="https://linkedin.com/in/mohamed-samir-a04705200" target="_blank"><img src="https://img.shields.io/badge/-Mohamed%20Samir-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://t.me/MoSamir_0" target="_blank"><img src="https://img.shields.io/badge/-Telegram-2CA5E0?style=for-the-badge&logo=Telegram&logoColor=white" alt="Telegram"/></a>
+<a href="https://mosamir.me/" target="_blank"><img src="https://img.shields.io/badge/-Portfolio-05122A?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:mosamir1.dev@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-### 🛠 &nbsp;I’m currently learning
+---
 
- ![React.js](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)
- ![Redux](https://img.shields.io/badge/Redux-05122A?style=flat&logo=redux&logoColor=593D88
-)
- ![Next.js](https://img.shields.io/badge/-Next.js-05122A?style=flat&logo=next.js)
- ![TypeScript](https://img.shields.io/badge/-TypeScript-05122A?style=flat&logo=typescript)
- 
-<!--![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js&logoColor=339933)&nbsp; -->
-<!-- ![Sass](https://img.shields.io/badge/-Sass-05122A?style=flat&logo=sass)&nbsp;
-![GraphQL](https://img.shields.io/badge/-GraphQL-05122A?style=flat&logo=GraphQL)&nbsp;
-![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=MongoDB)&nbsp;
-![Python](https://img.shields.io/badge/-Python%20-05122A?style=flat&logo=python)&nbsp;
+### 🛠 Tech Stack
 
- -->
-### Operating Systems :
-  
-  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-  ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-  
+**Cloud & Infrastructure as Code**  
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
+![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/-Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
 
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=MoSamir1&show_icons=true&locale=en&layout=compact&theme=radical" alt="most used languages" />
-<br>
+**Containers & Orchestration**  
+![Red Hat OpenShift](https://img.shields.io/badge/-OpenShift-EE0000?style=flat&logo=redhatopenshift&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/-Helm-0F1689?style=flat&logo=helm&logoColor=white)
+![Podman](https://img.shields.io/badge/-Podman-892CA0?style=flat&logo=podman&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
+**CI/CD & Version Control**  
+![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/-GitLab%20CI-FC6D26?style=flat&logo=gitlab&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
+
+**OS, Scripting & Development**  
+![Red Hat](https://img.shields.io/badge/-RHEL-EE0000?style=flat&logo=redhat&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
+---
+
+### 🚀 Featured Projects
+
+- **Serverless REST API & Automated Security Remediation on AWS** — Architected a serverless REST API (Lambda, API Gateway, DynamoDB, S3, CloudFront) provisioned with Terraform and Jenkins CI/CD, with KMS encryption, CloudTrail/CloudWatch monitoring, and automated remediation via AWS Config & Lambda.
+- **Automated RHEL Server Hardening & Rootless Container Deployment** — Provisioned RHEL instances on AWS using Terraform, automated LVM, SELinux, Firewalld, and Ansible Vault via Ansible Playbooks/Roles, and deployed rootless multi-container apps using Podman.
+- **End-to-End CI/CD Pipeline & High-Availability Deployment on OpenShift** — Built a Jenkins pipeline with Podman/Buildah to build, scan, and push images, deploying HA workloads on Red Hat OpenShift with Helm Charts, S2I, Persistent Storage, RBAC, and Network Policies.
+
+---
+
+### 📜 Certificates
+
+- **AWS Certified Solutions Architect – Associate (SAA-C03)**
+- **AWS Cloud Practitioner**
+- **Red Hat System Administration I & II** (RHCSA – RH124 / RH134)
+- **Red Hat Enterprise Linux Automation with Ansible** (RH294)
+- **Red Hat OpenShift Development I** (DO188) & **Administration I** (DO180)
+
+---
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=MoSamir1&show_icons=true&locale=en&layout=compact&theme=radical" alt="Most Used Languages" />
+</p>
+
 <a href="https://komarev.com/ghpvc/?username=MoSamir1&style=for-the-badge">
-    <img src="https://komarev.com/ghpvc/?username=MoSamir1&style=for-the-badge">
+  <img src="https://komarev.com/ghpvc/?username=MoSamir1&style=for-the-badge" alt="Profile Views" />
 </a>
