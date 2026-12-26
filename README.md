@@ -12,7 +12,7 @@
 - 🛠️ Experienced in **AWS cloud architecture**, **Red Hat Linux (RHEL)** administration, and infrastructure automation using **Terraform** and **Ansible**.
 - 🚀 Skilled in building **CI/CD pipelines** with **Jenkins** & **GitLab CI/CD**, and deploying containerized workloads on **OpenShift / Kubernetes** and **Podman / Docker**.
 - 🔒 Strong focus on cloud security, scalability, and system reliability.
-- 🌐 Check out my portfolio: [mosamir.me](https://mosamir.me/)
+- 🌐 Check out my portfolio: [mosamir.me](https://mosamir1.github.io/portfolio/)
 - 📫 Reach me at: [mosamir1.dev@gmail.com](mailto:mosamir1.dev@gmail.com)
 
 ---
